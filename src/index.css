@@ -1,5 +1,5 @@
 @import url("https://fonts.googleapis.com/css2?family=Alfa+Slab+One&display=swap");
-@import url("https://fonts.googleapis.com/css2?family=Asul:wght@400;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Cantora+One&display=swap");
 
 
 * {
@@ -12,6 +12,6 @@ html {
 
 body {
   margin: 0;
-  font-family: "Asul", Georgia, serif;
+  font-family: 'Cantora One', sans-serif, Georgia, serif;
   color: #3d1c08;
 }

@@ -1,7 +1,7 @@
 import { Link } from "react-router-dom";
 import ItemCard from "../components/ItemCard.jsx";
 import { cards } from "../data.js";
-import aboutUsImg from "../assets/aboutus.jpg";
+
 
 export default function Home() {
   return (
@@ -20,7 +20,7 @@ export default function Home() {
               tour, and inspect 3D models directly in the browser.
             </p>
           </div>
-          <img className="about-thumb" src={aboutUsImg} alt="The Great Sphinx with a pyramid behind it" />
+          <img className="about-thumb" src="/aboutus.webp" alt="The Great Sphinx with a pyramid behind it" />
         </section>
       </div>
       <section className="cards" id="collection">

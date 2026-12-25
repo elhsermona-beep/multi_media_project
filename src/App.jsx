@@ -3,11 +3,12 @@ import { BrowserRouter, Routes, Route, useLocation } from "react-router-dom";
 import Navbar from "./components/Navbar.jsx";
 import Footer from "./components/Footer.jsx";
 import Home from "./pages/Home.jsx";
+import Collection from "./pages/collection.jsx";
 import MapPage from "./pages/MapPage.jsx";
 import ItemPage from "./pages/ItemPage.jsx";
+import AboutCredits from "./pages/AboutCredits.jsx";
 import "./App.css";
 
-// scrolls to a section like /#about, or to the top of a new page
 function ScrollToSection() {
   const { pathname, hash, key } = useLocation();
   useEffect(() => {
@@ -25,8 +26,10 @@ export default function App() {
         <Navbar title="Egypt map tour" />
         <Routes>
           <Route path="/" element={<Home />} />
+          <Route path="/collection" element={<Collection />} />
           <Route path="/map" element={<MapPage />} />
           <Route path="/item/:id" element={<ItemPage />} />
+          <Route path="/about" element={<AboutCredits />} />
         </Routes>
         <Footer text="Interactive online exhibition of historic Egyptian landmarks, with 3D models and credited sources." />
       </div>
